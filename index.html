@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Micheleto Company | Produtos digitais para crescimento</title>
+<meta name="description" content="Micheleto Company é uma empresa de produtos digitais para crescimento de empresas e marcas. Conheça o Sinal, em produção aberta.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --deep:#07182E; --panel:#0D2440; --blue:#1D6FE0; --sky:#7FB8F0;
+  --green:#7FE3B1; --green-strong:#1FA36B; --ice:#F4F8FC; --muted:#9DB4CC;
+  --radius:20px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--deep);color:var(--ice);line-height:1.6}
+h1,h2,h3{font-family:Sora,Inter,system-ui,sans-serif;line-height:1.15;letter-spacing:-.01em}
+a{color:var(--sky)}
+.wrap{width:min(1120px,92vw);margin:0 auto}
+header{position:sticky;top:0;background:rgba(7,24,46,.92);backdrop-filter:blur(10px);border-bottom:1px solid rgba(127,184,240,.16);z-index:10}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 0}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ice);font-family:Sora,sans-serif;font-weight:700;font-size:1.05rem}
+.brand small{display:block;font-family:Inter,sans-serif;font-weight:500;color:var(--muted);font-size:.78rem;letter-spacing:.04em}
+.nav nav{display:flex;gap:22px;align-items:center;font-size:.95rem}
+.nav nav a{color:var(--muted);text-decoration:none}
+.nav nav a:hover{color:var(--ice)}
+.btn{display:inline-block;padding:13px 24px;border-radius:999px;font-weight:600;text-decoration:none;font-size:.98rem;transition:transform .15s ease,background .15s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn-primary{background:linear-gradient(100deg,var(--blue),var(--green-strong));color:#fff}
+.btn-ghost{border:1px solid rgba(127,184,240,.45);color:var(--ice)}
+.hero{padding:88px 0 72px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:auto -20% -55% 35%;height:520px;background:radial-gradient(closest-side,rgba(29,111,224,.35),transparent);pointer-events:none}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--green);font-weight:600;font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;margin-bottom:20px}
+.eyebrow::before{content:"";width:26px;height:2px;background:linear-gradient(90deg,var(--blue),var(--green))}
+.hero h1{font-size:clamp(2.3rem,6vw,4rem);max-width:15ch}
+.hero h1 .grad{background:linear-gradient(92deg,var(--sky),var(--green));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{margin:24px 0 34px;font-size:clamp(1.05rem,2.4vw,1.3rem);color:var(--muted);max-width:58ch}
+.cta{display:flex;flex-wrap:wrap;gap:14px}
+.audiences{margin-top:44px;color:var(--muted);font-size:.95rem}
+.audiences strong{color:var(--ice);font-weight:600}
+section{padding:72px 0}
+.section-head{max-width:64ch;margin-bottom:40px}
+.section-head h2{font-size:clamp(1.7rem,4vw,2.5rem);margin-bottom:14px}
+.section-head p{color:var(--muted);font-size:1.05rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.card{background:var(--panel);border:1px solid rgba(127,184,240,.16);border-radius:var(--radius);padding:28px}
+.card h3{font-size:1.15rem;margin-bottom:10px}
+.card p{color:var(--muted);font-size:.98rem}
+.card .tag{display:inline-block;font-size:.75rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--green);margin-bottom:14px}
+.sinal{background:linear-gradient(160deg,rgba(29,111,224,.16),rgba(127,227,177,.06));border:1px solid rgba(127,227,177,.25);border-radius:28px;padding:clamp(28px,5vw,56px)}
+.sinal h2{font-size:clamp(1.9rem,4.5vw,3rem);margin-bottom:16px}
+.sinal p{color:var(--muted);max-width:62ch;font-size:1.05rem}
+.sinal .cta{margin-top:30px}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px;margin-top:36px}
+.rule{border-top:2px solid var(--blue);padding-top:16px}
+.rule strong{display:block;font-family:Sora,sans-serif;margin-bottom:6px}
+.rule span{color:var(--muted);font-size:.95rem}
+.method ol{list-style:none;counter-reset:step;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.method li{background:var(--panel);border-radius:var(--radius);padding:26px;border:1px solid rgba(127,184,240,.14)}
+.method li::before{counter-increment:step;content:counter(step,decimal-leading-zero);font-family:Sora,sans-serif;font-weight:700;color:var(--green);display:block;margin-bottom:12px}
+.method li strong{display:block;margin-bottom:8px;font-family:Sora,sans-serif}
+.method li span{color:var(--muted);font-size:.95rem}
+footer{border-top:1px solid rgba(127,184,240,.16);padding:40px 0 56px;color:var(--muted);font-size:.92rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center}
+footer a{color:var(--muted)}
+@media (max-width:640px){
+  .nav nav a:not(.btn){display:none}
+  .hero{padding:56px 0 48px}
+  section{padding:52px 0}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#inicio" aria-label="Micheleto Company, início">
+      <svg width="40" height="40" viewBox="0 0 48 48" role="img" aria-label="M de growth">
+        <defs><linearGradient id="mg" x1="0" y1="1" x2="1" y2="0">
+          <stop offset="0" stop-color="#1D6FE0"/><stop offset="1" stop-color="#7FE3B1"/>
+        </linearGradient></defs>
+        <rect width="48" height="48" rx="11" fill="#0D2440"/>
+        <path d="M10 36 V14 L24 28 L38 12 V36" fill="none" stroke="url(#mg)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="38" cy="12" r="3.4" fill="#7FE3B1"/>
+      </svg>
+      <span>Micheleto Company<small>PRODUTOS DIGITAIS</small></span>
+    </a>
+    <nav aria-label="Navegação principal">
+      <a href="#sinal">Sinal</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#metodo">Método</a>
+      <a class="btn btn-ghost" href="https://sinal-tawny.vercel.app" target="_blank" rel="noopener">Abrir o Sinal</a>
+    </nav>
+  </div>
+</header>
+
+<main id="inicio">
+  <div class="wrap hero">
+    <p class="eyebrow">Empresa de produtos digitais</p>
+    <h1>Produtos digitais para empresas <span class="grad">crescerem com método</span></h1>
+    <p class="lead">A Micheleto Company constrói aplicativos para crescimento de empresas e marcas. Nosso produto em destaque é o Sinal, construído em produção aberta para mostrar, na prática, como um produto digital nasce, é testado e aprende.</p>
+    <div class="cta">
+      <a class="btn btn-primary" href="#sinal">Conhecer o Sinal</a>
+      <a class="btn btn-ghost" href="https://www.linkedin.com/in/micheleto-product/" target="_blank" rel="noopener">LinkedIn do Guilherme</a>
+    </div>
+    <p class="audiences">Para <strong>investidores</strong> que leem método, <strong>empresários</strong> que decidem verba, <strong>gestores</strong> que usam o número no dia a dia e <strong>consumidores</strong> dos nossos produtos.</p>
+  </div>
+
+  <section id="sinal">
+    <div class="wrap">
+      <div class="sinal">
+        <p class="eyebrow">Produto em destaque, em produção aberta</p>
+        <h2>Sinal: ver o sinal no meio do ruído</h2>
+        <p>O Sinal recebe os dados dos canais de marketing e devolve uma leitura de Growth para decidir onde manter verba, onde cortar e o que testar. Sem achismo e sem número inventado para preencher tela.</p>
+        <div class="rules">
+          <div class="rule"><strong>Cobertura visível</strong><span>Quando não há dado, o relatório diz que não há dado. Ausência nunca vira zero fingido.</span></div>
+          <div class="rule"><strong>Razão com base</strong><span>CAC, CPL e ROAS só aparecem com numerador e denominador no mesmo escopo.</span></div>
+          <div class="rule"><strong>Acesso por escopo</strong><span>Quem cuida de um canal enxerga só aquele canal. Quem lidera enxerga o todo.</span></div>
+        </div>
+        <div class="cta">
+          <a class="btn btn-primary" href="https://sinal-tawny.vercel.app" target="_blank" rel="noopener">Abrir o Sinal</a>
+        </div>
+        <p style="margin-top:18px;font-size:.92rem">O Sinal está em produção aberta. Ainda não é um lançamento comercial.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="como-funciona">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Como o Sinal trabalha</h2>
+        <p>Uma leitura só, com a prova ao lado do número, para a decisão de verba ficar mais simples e mais honesta.</p>
+      </div>
+      <div class="grid">
+        <article class="card"><span class="tag">Entrada</span><h3>Dados dos canais</h3><p>Importação por planilha e catálogo de canais de marketing, com demonstração sempre identificada quando o dado é de demonstração.</p></article>
+        <article class="card"><span class="tag">Leitura</span><h3>Growth com cobertura</h3><p>Cada número mostra período, canal e cobertura. O que falta aparece como falta, não como resultado.</p></article>
+        <article class="card"><span class="tag">Decisão</span><h3>Manter, cortar ou testar</h3><p>Experimentos com hipótese, critério de sucesso e aprendizado registrado, para o próximo passo nascer do teste anterior.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="metodo" class="method">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Construção em público, com plano</h2>
+        <p>A Micheleto Company usa o Sinal como caso público: Business Plan, GTM e aprendizado registrado, um teste por vez.</p>
+      </div>
+      <ol>
+        <li><strong>Problema real</strong><span>Produto nasce de uma dor concreta de empresa, não de uma lista de funcionalidades.</span></li>
+        <li><strong>Teste pequeno</strong><span>Validar rápido e com custo mínimo antes de escalar qualquer aposta.</span></li>
+        <li><strong>Prova e aprendizado</strong><span>O que foi construído, o que foi testado e o que mudou na decisão seguinte.</span></li>
+        <li><strong>Crescimento com método</strong><span>CEO-Led, Marketing-Led e Community-Led, nesta ordem, para crescer sem queimar verba.</span></li>
+      </ol>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Micheleto Company. Produtos digitais para crescimento de empresas e marcas.</span>
+    <span><a href="https://sinal-tawny.vercel.app" target="_blank" rel="noopener">Sinal</a> · <a href="https://www.linkedin.com/in/micheleto-product/" target="_blank" rel="noopener">LinkedIn</a></span>
+  </div>
+</footer>
+</body>
+</html>
